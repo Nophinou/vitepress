@@ -1,0 +1,5 @@
+// Dépendances et caches : régénérés localement
+node_modules
+.vitepress/cache
+.vitepress/dist
+.vitepress/.temp

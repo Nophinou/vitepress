@@ -24,6 +24,8 @@ features:
     details: I either spend five hundred hours on arcade-type games such as Celeste, Spelunky, and Risk of Rain, or I sacrifice my nights to experience in a single sitting narrative games such as Omori, Citizen Sleeper, or OneShot. 
 ---
 
+<!-- 
+
 
 <script setup lang="ts">
 import { onMounted } from 'vue'
@@ -85,6 +87,9 @@ $card.addEventListener('mouseleave', () => {
 
 
 })
-</script>
+</script> 
+
+
+-->
 
 
